@@ -803811,15 +803811,15 @@
         </k_ele>
         <r_ele>
             <reb>すみよしえき</reb>
-            <romaji>sumiyoshieki</romaji>
+            <romaji>sumiyoshi eki</romaji>
         </r_ele>
         <trans>
-            <name_type>place name</name_type>
+            <name_type>railway station</name_type>
             <trans_det xml:lang="eng">Sumiyoshi Station</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
-                <dictionaryEntryTypeList>WORD_PLACE</dictionaryEntryTypeList>
+                <dictionaryEntryTypeList>WORD_STATION_NAME</dictionaryEntryTypeList>
                 <uniqueKeyList>住吉駅/すみよしえき/1</uniqueKeyList>
             </oldPolishJapaneseDictionary>
         </misc>
@@ -860800,15 +860800,15 @@
         </k_ele>
         <r_ele>
             <reb>こくふえき</reb>
-            <romaji>kokufueki</romaji>
+            <romaji>kokufu eki</romaji>
         </r_ele>
         <trans>
-            <name_type>place name</name_type>
+            <name_type>railway station</name_type>
             <trans_det xml:lang="eng">Kokufu Station</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
-                <dictionaryEntryTypeList>WORD_PLACE</dictionaryEntryTypeList>
+                <dictionaryEntryTypeList>WORD_STATION_NAME</dictionaryEntryTypeList>
                 <uniqueKeyList>国府駅/こくふえき/1</uniqueKeyList>
             </oldPolishJapaneseDictionary>
         </misc>
@@ -882091,6 +882091,82 @@
             <oldPolishJapaneseDictionary>
                 <dictionaryEntryTypeList>WORD_SERVICE</dictionaryEntryTypeList>
                 <uniqueKeyList>淘宝/タオバオ/1</uniqueKeyList>
+            </oldPolishJapaneseDictionary>
+        </misc>
+    </entry>
+    <entry>
+        <ent_seq>5748126</ent_seq>
+        <k_ele>
+            <keb>バウンティ号の反乱</keb>
+        </k_ele>
+        <r_ele>
+            <reb>バウンティごうのはんらん</reb>
+            <romaji>bauntigounohanran</romaji>
+        </r_ele>
+        <trans>
+            <name_type>work of art, literature, music, etc. name</name_type>
+            <name_type>event</name_type>
+            <trans_det xml:lang="eng">Mutiny on the Bounty</trans_det>
+        </trans>
+        <misc>
+            <oldPolishJapaneseDictionary>
+                <dictionaryEntryTypeList>WORD_WORK</dictionaryEntryTypeList>
+                <dictionaryEntryTypeList>WORD_EVENT</dictionaryEntryTypeList>
+                <uniqueKeyList>バウンティ号の反乱/バウンティごうのはんらん/1</uniqueKeyList>
+            </oldPolishJapaneseDictionary>
+        </misc>
+    </entry>
+    <entry>
+        <ent_seq>5748128</ent_seq>
+        <r_ele>
+            <reb>コリアタイムス</reb>
+            <romaji>koriataimusu</romaji>
+        </r_ele>
+        <trans>
+            <name_type>product name</name_type>
+            <trans_det xml:lang="eng">The Korea Times</trans_det>
+        </trans>
+        <misc>
+            <oldPolishJapaneseDictionary>
+                <dictionaryEntryTypeList>WORD_PRODUCT_NAME</dictionaryEntryTypeList>
+                <uniqueKeyList>-/コリアタイムス/1</uniqueKeyList>
+            </oldPolishJapaneseDictionary>
+        </misc>
+    </entry>
+    <entry>
+        <ent_seq>5748129</ent_seq>
+        <r_ele>
+            <reb>キオクシア</reb>
+            <romaji>kiokushia</romaji>
+        </r_ele>
+        <trans>
+            <name_type>company name</name_type>
+            <trans_det xml:lang="eng">Kioxia (memory chip manufacturer)</trans_det>
+        </trans>
+        <misc>
+            <oldPolishJapaneseDictionary>
+                <dictionaryEntryTypeList>WORD_COMPANY_NAME</dictionaryEntryTypeList>
+                <uniqueKeyList>-/キオクシア/1</uniqueKeyList>
+            </oldPolishJapaneseDictionary>
+        </misc>
+    </entry>
+    <entry>
+        <ent_seq>5748130</ent_seq>
+        <k_ele>
+            <keb>Ｋｉｍｉ</keb>
+        </k_ele>
+        <r_ele>
+            <reb>キミ</reb>
+            <romaji>kimi</romaji>
+        </r_ele>
+        <trans>
+            <name_type>product name</name_type>
+            <trans_det xml:lang="eng">Kimi (family of large language models by Moonshot AI)</trans_det>
+        </trans>
+        <misc>
+            <oldPolishJapaneseDictionary>
+                <dictionaryEntryTypeList>WORD_PRODUCT_NAME</dictionaryEntryTypeList>
+                <uniqueKeyList>Ｋｉｍｉ/キミ/1</uniqueKeyList>
             </oldPolishJapaneseDictionary>
         </misc>
     </entry>

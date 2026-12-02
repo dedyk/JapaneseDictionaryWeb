@@ -135370,7 +135370,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Shintakasegawa Undergound Power Station</trans_det>
+            <trans_det xml:lang="eng">Shintakasegawa Underground Power Station</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -184034,7 +184034,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Shintoyone Undergound Power Station</trans_det>
+            <trans_det xml:lang="eng">Shintoyone Underground Power Station</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -664800,7 +664800,7 @@
         </r_ele>
         <trans>
             <name_type>organization name</name_type>
-            <trans_det xml:lang="eng">ChengChi Universirty Libraries</trans_det>
+            <trans_det xml:lang="eng">ChengChi University Libraries</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -1292063,26 +1292063,6 @@
             <oldPolishJapaneseDictionary>
                 <dictionaryEntryTypeList>WORD_PERSON</dictionaryEntryTypeList>
                 <uniqueKeyList>川端茅舎/かわばたぼうしゃ/1</uniqueKeyList>
-            </oldPolishJapaneseDictionary>
-        </misc>
-    </entry>
-    <entry>
-        <ent_seq>5464901</ent_seq>
-        <k_ele>
-            <keb>川端茅舎</keb>
-        </k_ele>
-        <r_ele>
-            <reb>かわばたぼぷしゃ</reb>
-            <romaji>kawabatabopusha</romaji>
-        </r_ele>
-        <trans>
-            <name_type>full name of a particular person</name_type>
-            <trans_det xml:lang="eng">Kawabata Bousha</trans_det>
-        </trans>
-        <misc>
-            <oldPolishJapaneseDictionary>
-                <dictionaryEntryTypeList>WORD_PERSON</dictionaryEntryTypeList>
-                <uniqueKeyList>川端茅舎/かわばたぼぷしゃ/1</uniqueKeyList>
             </oldPolishJapaneseDictionary>
         </misc>
     </entry>

@@ -72148,7 +72148,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Phillipines</trans_det>
+            <trans_det xml:lang="eng">Philippines</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -1073907,7 +1073907,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Matanogawa Undergound Power Station</trans_det>
+            <trans_det xml:lang="eng">Matanogawa Underground Power Station</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -1826137,12 +1826137,12 @@
             <romaji>youteizan</romaji>
         </r_ele>
         <trans>
-            <name_type>unclassified name</name_type>
-            <trans_det xml:lang="eng">Yōteizan</trans_det>
+            <name_type>place name</name_type>
+            <trans_det xml:lang="eng">Mount Yōtei</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
-                <dictionaryEntryTypeList>WORD_UNCLASS_NAME</dictionaryEntryTypeList>
+                <dictionaryEntryTypeList>WORD_PLACE</dictionaryEntryTypeList>
                 <uniqueKeyList>羊蹄山/ようていざん/1</uniqueKeyList>
             </oldPolishJapaneseDictionary>
         </misc>

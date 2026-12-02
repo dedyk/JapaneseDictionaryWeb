@@ -179862,7 +179862,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Aparri (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Aparri (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -216449,7 +216449,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Angeles (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Angeles (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -240253,7 +240253,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Ilagan (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Ilagan (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -241525,7 +241525,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Iligan (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Iligan (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -247491,7 +247491,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Infanta (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Infanta (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -255484,13 +255484,15 @@
             <romaji>wiriamu</romaji>
         </r_ele>
         <trans>
-            <name_type>unclassified name</name_type>
-            <trans_det xml:lang="eng">Wiliam</trans_det>
+            <name_type>given name or forename, gender not specified</name_type>
+            <name_type>family or surname</name_type>
             <trans_det xml:lang="eng">William</trans_det>
+            <trans_det xml:lang="eng">Wiliam</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
-                <dictionaryEntryTypeList>WORD_UNCLASS_NAME</dictionaryEntryTypeList>
+                <dictionaryEntryTypeList>WORD_NAME</dictionaryEntryTypeList>
+                <dictionaryEntryTypeList>WORD_SURNAME_NAME</dictionaryEntryTypeList>
                 <uniqueKeyList>-/ウィリアム/1</uniqueKeyList>
             </oldPolishJapaneseDictionary>
         </misc>
@@ -255917,7 +255919,7 @@
         </r_ele>
         <trans>
             <name_type>family or surname</name_type>
-            <trans_det xml:lang="eng">Willamson</trans_det>
+            <trans_det xml:lang="eng">Williamson</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -256393,7 +256395,7 @@
         </r_ele>
         <trans>
             <name_type>full name of a particular person</name_type>
-            <trans_det xml:lang="eng">Willilam Lawes</trans_det>
+            <trans_det xml:lang="eng">William Lawes</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -256550,6 +256552,7 @@
         <trans>
             <name_type>male given name or forename</name_type>
             <trans_det xml:lang="eng">Will</trans_det>
+            <trans_det xml:lang="eng">Wil</trans_det>
         </trans>
         <trans>
             <name_type>place name</name_type>
@@ -325938,7 +325941,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Cape Engano (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Cape Engano (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -341864,7 +341867,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Ozamiz (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Ozamiz (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -362269,7 +362272,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Ormoc (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Ormoc (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -364583,7 +364586,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Olongapo (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Olongapo (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -375746,7 +375749,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Cagayan de Oro (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Cagayan de Oro (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -392784,7 +392787,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Cabanatuan (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Cabanatuan (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -411002,7 +411005,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Calbayog (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Calbayog (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -415162,7 +415165,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Caloocan (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Caloocan (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -418684,7 +418687,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Candon (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Candon (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -425748,7 +425751,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Gasan (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Gasan (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -429450,7 +429453,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Gapan (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Gapan (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -447379,7 +447382,7 @@
     <entry>
         <ent_seq>5025464</ent_seq>
         <r_ele>
-            <reb>キャサリンゼタ・ジョーンズ</reb>
+            <reb>キャサリン・ゼタジョーンズ</reb>
             <romaji>kyasarinzetajoonzu</romaji>
         </r_ele>
         <trans>
@@ -447389,24 +447392,7 @@
         <misc>
             <oldPolishJapaneseDictionary>
                 <dictionaryEntryTypeList>WORD_PERSON</dictionaryEntryTypeList>
-                <uniqueKeyList>-/キャサリンゼタ・ジョーンズ/1</uniqueKeyList>
-            </oldPolishJapaneseDictionary>
-        </misc>
-    </entry>
-    <entry>
-        <ent_seq>5025465</ent_seq>
-        <r_ele>
-            <reb>キャサリンゼタジョーンズ</reb>
-            <romaji>kyasarinzetajoonzu</romaji>
-        </r_ele>
-        <trans>
-            <name_type>full name of a particular person</name_type>
-            <trans_det xml:lang="eng">Catherine Zeta-Jones</trans_det>
-        </trans>
-        <misc>
-            <oldPolishJapaneseDictionary>
-                <dictionaryEntryTypeList>WORD_PERSON</dictionaryEntryTypeList>
-                <uniqueKeyList>-/キャサリンゼタジョーンズ/1</uniqueKeyList>
+                <uniqueKeyList>-/キャサリン・ゼタジョーンズ/1</uniqueKeyList>
             </oldPolishJapaneseDictionary>
         </misc>
     </entry>
@@ -449368,7 +449354,7 @@
     <entry>
         <ent_seq>5025587</ent_seq>
         <r_ele>
-            <reb>キャリー・アンモス</reb>
+            <reb>キャリーアン・モス</reb>
             <romaji>kyariianmosu</romaji>
         </r_ele>
         <trans>
@@ -449378,7 +449364,7 @@
         <misc>
             <oldPolishJapaneseDictionary>
                 <dictionaryEntryTypeList>WORD_PERSON</dictionaryEntryTypeList>
-                <uniqueKeyList>-/キャリー・アンモス/1</uniqueKeyList>
+                <uniqueKeyList>-/キャリーアン・モス/1</uniqueKeyList>
             </oldPolishJapaneseDictionary>
         </misc>
     </entry>
@@ -520647,7 +520633,7 @@
         <trans>
             <name_type>unclassified name</name_type>
             <trans_det xml:lang="eng">Grand</trans_det>
-            <trans_det xml:lang="eng">Grantd</trans_det>
+            <trans_det xml:lang="eng">Grant</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -541307,7 +541293,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Quezon City (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Quezon City (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -566849,7 +566835,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Cotabato (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Cotabato (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -627928,7 +627914,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Mount San Antonio (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Mount San Antonio (Philippines)</trans_det>
             <trans_det xml:lang="eng">San Antonio Peak</trans_det>
         </trans>
         <misc>
@@ -631899,8 +631885,8 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Santa Lucfa (Uruguay)</trans_det>
-            <trans_det xml:lang="eng">Santa Lucia (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Santa Lucia (Uruguay)</trans_det>
+            <trans_det xml:lang="eng">Santa Lucia (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -636158,7 +636144,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">San Narciso (Philipines)</trans_det>
+            <trans_det xml:lang="eng">San Narciso (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -636677,7 +636663,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">San Pablo (Philipines)</trans_det>
+            <trans_det xml:lang="eng">San Pablo (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -638613,7 +638599,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Zamboanga (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Zamboanga (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -651119,7 +651105,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Siachen Glaciel (glacier)</trans_det>
+            <trans_det xml:lang="eng">Siachen Glacier (glacier)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -702069,7 +702055,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Silay (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Silay (Philippines)</trans_det>
             <trans_det xml:lang="eng">Shirai</trans_det>
         </trans>
         <misc>
@@ -728484,12 +728470,14 @@
             <romaji>janjakku</romaji>
         </r_ele>
         <trans>
-            <name_type>full name of a particular person</name_type>
-            <trans_det xml:lang="eng">Jean-Jackques</trans_det>
+            <name_type>male given name or forename</name_type>
+            <name_type>family or surname</name_type>
+            <trans_det xml:lang="eng">Jean-Jacques</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
-                <dictionaryEntryTypeList>WORD_PERSON</dictionaryEntryTypeList>
+                <dictionaryEntryTypeList>WORD_MALE_NAME</dictionaryEntryTypeList>
+                <dictionaryEntryTypeList>WORD_SURNAME_NAME</dictionaryEntryTypeList>
                 <uniqueKeyList>-/ジャン・ジャック/1</uniqueKeyList>
             </oldPolishJapaneseDictionary>
         </misc>
@@ -786096,7 +786084,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Surigao (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Surigao (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -805268,7 +805256,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Cervantes (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Cervantes (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -827173,7 +827161,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Lake Taal (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Lake Taal (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -832340,7 +832328,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Tacloban (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Tacloban (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -851855,7 +851843,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Dagupan (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Dagupan (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -855291,7 +855279,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Davao (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Davao (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -863379,7 +863367,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Chico (Philipines) (river)</trans_det>
+            <trans_det xml:lang="eng">Chico (Philippines) (river)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -876315,13 +876303,12 @@
             <romaji>chaachi</romaji>
         </r_ele>
         <trans>
-            <name_type>unclassified name</name_type>
-            <trans_det xml:lang="eng">Chruch</trans_det>
+            <name_type>family or surname</name_type>
             <trans_det xml:lang="eng">Church</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
-                <dictionaryEntryTypeList>WORD_UNCLASS_NAME</dictionaryEntryTypeList>
+                <dictionaryEntryTypeList>WORD_SURNAME_NAME</dictionaryEntryTypeList>
                 <uniqueKeyList>-/チャーチ/1</uniqueKeyList>
             </oldPolishJapaneseDictionary>
         </misc>
@@ -981951,7 +981938,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Dumaguete (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Dumaguete (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -1009095,7 +1009082,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Navotas (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Navotas (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -1079255,7 +1079242,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Baao (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Baao (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -1086867,7 +1086854,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Laguna de Bay (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Laguna de Bay (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -1088226,7 +1088213,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Baguio (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Baguio (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -1089224,7 +1089211,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Bacolod (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Bacolod (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -1104193,7 +1104180,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Baltoro Glaciel (glacier)</trans_det>
+            <trans_det xml:lang="eng">Baltoro Glacier (glacier)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -1108111,7 +1108098,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Bangar (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Bangar (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -1118204,7 +1118191,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Pasay (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Pasay (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -1118548,7 +1118535,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Pasig (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Pasig (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -1128062,7 +1128049,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Paranaque (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Paranaque (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -1138699,7 +1138686,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Hispar Glaciel (glacier)</trans_det>
+            <trans_det xml:lang="eng">Hispar Glacier (glacier)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -1143178,17 +1143165,17 @@
     <entry>
         <ent_seq>5065906</ent_seq>
         <r_ele>
-            <reb>ヒラリーシェパード・ターナー</reb>
+            <reb>ヒラリー・シェパードターナー</reb>
             <romaji>hirariishepaadotaanaa</romaji>
         </r_ele>
         <trans>
             <name_type>full name of a particular person</name_type>
-            <trans_det xml:lang="eng">Hilary Shepard Turner</trans_det>
+            <trans_det xml:lang="eng">Hilary Shepard-Turner</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
                 <dictionaryEntryTypeList>WORD_PERSON</dictionaryEntryTypeList>
-                <uniqueKeyList>-/ヒラリーシェパード・ターナー/1</uniqueKeyList>
+                <uniqueKeyList>-/ヒラリー・シェパードターナー/1</uniqueKeyList>
             </oldPolishJapaneseDictionary>
         </misc>
     </entry>
@@ -1145822,7 +1145809,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Gingoog (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Gingoog (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -1148747,7 +1148734,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Biafo Glaciel (glacier)</trans_det>
+            <trans_det xml:lang="eng">Biafo Glacier (glacier)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -1166948,7 +1166935,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Pili (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Pili (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -1169610,30 +1169597,19 @@
             <reb>ピカルディ</reb>
             <romaji>pikarudi</romaji>
         </r_ele>
-        <trans>
-            <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Picardie (France)</trans_det>
-        </trans>
-        <misc>
-            <oldPolishJapaneseDictionary>
-                <dictionaryEntryTypeList>WORD_PLACE</dictionaryEntryTypeList>
-                <uniqueKeyList>-/ピカルディ/1</uniqueKeyList>
-            </oldPolishJapaneseDictionary>
-        </misc>
-    </entry>
-    <entry>
-        <ent_seq>5067435</ent_seq>
         <r_ele>
             <reb>ピカルディー</reb>
             <romaji>pikarudii</romaji>
         </r_ele>
         <trans>
-            <name_type>unclassified name</name_type>
-            <trans_det xml:lang="eng">Picardie</trans_det>
+            <name_type>place name</name_type>
+            <trans_det xml:lang="eng">Picardie (France)</trans_det>
+            <trans_det xml:lang="eng">Picardy</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
-                <dictionaryEntryTypeList>WORD_UNCLASS_NAME</dictionaryEntryTypeList>
+                <dictionaryEntryTypeList>WORD_PLACE</dictionaryEntryTypeList>
+                <uniqueKeyList>-/ピカルディ/1</uniqueKeyList>
                 <uniqueKeyList>-/ピカルディー/1</uniqueKeyList>
             </oldPolishJapaneseDictionary>
         </misc>
@@ -1241596,7 +1241572,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Butuan (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Butuan (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -1261811,7 +1261787,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Puerto Princesa (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Puerto Princesa (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -1276686,7 +1276662,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Punmah Glaciel (glacier)</trans_det>
+            <trans_det xml:lang="eng">Punmah Glacier (glacier)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -1340322,7 +1340298,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Jolo (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Jolo (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -1357992,7 +1357968,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Bontoc (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Bontoc (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -1387561,7 +1387537,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Makati (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Makati (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -1413907,7 +1413883,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Manila (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Manila (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -1418769,7 +1418745,7 @@
         <trans>
             <name_type>place name</name_type>
             <trans_det xml:lang="eng">Malawi</trans_det>
-            <trans_det xml:lang="eng">Marawi (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Marawi (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -1432922,7 +1432898,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Malolos (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Malolos (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -1501824,7 +1501800,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Montalban (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Montalban (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -1538183,7 +1538159,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Laoag (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Laoag (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -1555450,7 +1555426,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Lapu-lapu (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Lapu-lapu (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -1583690,7 +1583666,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Lipa (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Lipa (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -1593274,7 +1593250,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Lingayen (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Lingayen (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -1606714,7 +1606690,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Lucena (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Lucena (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -1623621,7 +1623597,7 @@
         <trans>
             <name_type>place name</name_type>
             <trans_det xml:lang="eng">Legaspi</trans_det>
-            <trans_det xml:lang="eng">Legaspi (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Legaspi (Philippines)</trans_det>
             <trans_det xml:lang="eng">Legazpi (Philipines)</trans_det>
         </trans>
         <misc>
@@ -1650261,7 +1650237,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Los Banos (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Los Banos (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -1655507,7 +1655483,7 @@
         <trans>
             <name_type>place name</name_type>
             <trans_det xml:lang="eng">Rojas (Argentina)</trans_det>
-            <trans_det xml:lang="eng">Roxas (Philipines)</trans_det>
+            <trans_det xml:lang="eng">Roxas (Philippines)</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>

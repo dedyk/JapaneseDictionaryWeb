@@ -1938023,26 +1938023,6 @@
         </misc>
     </entry>
     <entry>
-        <ent_seq>5598140</ent_seq>
-        <k_ele>
-            <keb>八百万の神</keb>
-        </k_ele>
-        <r_ele>
-            <reb>やおよろずかみ</reb>
-            <romaji>yaoyorozukami</romaji>
-        </r_ele>
-        <trans>
-            <name_type>full name of a particular person</name_type>
-            <trans_det xml:lang="eng">Yaoyorozu no Kami</trans_det>
-        </trans>
-        <misc>
-            <oldPolishJapaneseDictionary>
-                <dictionaryEntryTypeList>WORD_PERSON</dictionaryEntryTypeList>
-                <uniqueKeyList>八百万の神/やおよろずかみ/1</uniqueKeyList>
-            </oldPolishJapaneseDictionary>
-        </misc>
-    </entry>
-    <entry>
         <ent_seq>5598141</ent_seq>
         <k_ele>
             <keb>八百稔</keb>

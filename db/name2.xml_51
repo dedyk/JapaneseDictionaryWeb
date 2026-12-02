@@ -286041,8 +286041,8 @@
             <keb>伊邪那岐</keb>
         </k_ele>
         <r_ele>
-            <reb>いさなぎ</reb>
-            <romaji>isanagi</romaji>
+            <reb>いざなぎ</reb>
+            <romaji>izanagi</romaji>
         </r_ele>
         <trans>
             <name_type>deity</name_type>
@@ -286051,7 +286051,7 @@
         <misc>
             <oldPolishJapaneseDictionary>
                 <dictionaryEntryTypeList>WORD_DEITY</dictionaryEntryTypeList>
-                <uniqueKeyList>伊邪那岐/いさなぎ/1</uniqueKeyList>
+                <uniqueKeyList>伊邪那岐/いざなぎ/1</uniqueKeyList>
             </oldPolishJapaneseDictionary>
         </misc>
     </entry>
@@ -530021,11 +530021,16 @@
             <romaji>ikishima</romaji>
         </r_ele>
         <trans>
+            <name_type>place name</name_type>
+            <trans_det xml:lang="eng">Iki Island</trans_det>
+        </trans>
+        <trans>
             <name_type>family or surname</name_type>
             <trans_det xml:lang="eng">Ikishima</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
+                <dictionaryEntryTypeList>WORD_PLACE</dictionaryEntryTypeList>
                 <dictionaryEntryTypeList>WORD_SURNAME_NAME</dictionaryEntryTypeList>
                 <uniqueKeyList>壱岐島/いきしま/1</uniqueKeyList>
             </oldPolishJapaneseDictionary>
@@ -908679,7 +908684,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Shiobara Undergound Power Station</trans_det>
+            <trans_det xml:lang="eng">Shiobara Underground Power Station</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -935484,7 +935489,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Okususobana Undergound Power Station</trans_det>
+            <trans_det xml:lang="eng">Okususobana Underground Power Station</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -937694,7 +937699,7 @@
         </r_ele>
         <trans>
             <name_type>place name</name_type>
-            <trans_det xml:lang="eng">Okutataragi Undergound Power Station</trans_det>
+            <trans_det xml:lang="eng">Okutataragi Underground Power Station</trans_det>
         </trans>
         <misc>
             <oldPolishJapaneseDictionary>

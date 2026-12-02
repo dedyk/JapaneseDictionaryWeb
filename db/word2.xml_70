@@ -1524,6 +1524,9 @@
             <s_inf xml:lang="pol">osoba ni</s_inf>
             <gloss xml:lang="pol">konsultować</gloss>
             <gloss xml:lang="pol">radzić się</gloss>
+            <gloss xml:lang="pol">naradzić się</gloss>
+            <gloss xml:lang="pol">omówić</gloss>
+            <gloss xml:lang="pol">przedyskutować</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary notExistsInJMdict="true">
@@ -38899,25 +38902,6 @@
         <misc>
             <oldPolishJapaneseDictionary notExistsInJMdict="true">
                 <entries id="49739" dictionaryEntryTypeList="WORD_NOUN" kanji="洗車機" kana="せんしゃき" romaji="senshaki" uniqueKey="洗車機/せんしゃき/1"/>
-                <groupsList>OTHER</groupsList>
-            </oldPolishJapaneseDictionary>
-        </misc>
-    </entry>
-    <entry>
-        <ent_seq>7050270</ent_seq>
-        <k_ele>
-            <keb>石油公団</keb>
-        </k_ele>
-        <r_ele>
-            <reb kana_type="HIRAGANA" romaji="sekiyu koudan">せきゆこうだん</reb>
-        </r_ele>
-        <sense>
-            <pos>noun (common) (futsuumeishi)</pos>
-            <gloss xml:lang="pol">Japan National Oil Corporation</gloss>
-        </sense>
-        <misc>
-            <oldPolishJapaneseDictionary notExistsInJMdict="true">
-                <entries id="50270" dictionaryEntryTypeList="WORD_NOUN" kanji="石油公団" kana="せきゆこうだん" romaji="sekiyu koudan" uniqueKey="石油公団/せきゆこうだん/1"/>
                 <groupsList>OTHER</groupsList>
             </oldPolishJapaneseDictionary>
         </misc>

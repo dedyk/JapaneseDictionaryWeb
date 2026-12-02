@@ -19797,6 +19797,7 @@
             <gloss xml:lang="pol">rozpraszanie</gloss>
             <gloss xml:lang="pol">rozpędzenie</gloss>
             <gloss xml:lang="pol">znikanie</gloss>
+            <gloss xml:lang="pol">zanikanie</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -22370,7 +22371,9 @@
             <pos>noun (common) (futsuumeishi)</pos>
             <s_inf xml:lang="pol">chmury w postaci grubej i gęstej, niebieskiej albo szarej warstwy, przez którą słońce lub księżyc przeświecają jak przez matowe szkło</s_inf>
             <gloss xml:lang="eng">altostratus clouds</gloss>
+            <gloss xml:lang="pol">altostratus</gloss>
             <gloss xml:lang="pol">chmury altostratus</gloss>
+            <gloss xml:lang="pol">chmura średnia warstwowa</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -39656,7 +39659,12 @@
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <gloss xml:lang="eng">poetic diction</gloss>
+            <gloss xml:lang="eng">poetic word</gloss>
+            <gloss xml:lang="eng">words used in poetry</gloss>
             <gloss xml:lang="pol">styl poetycki</gloss>
+            <gloss xml:lang="pol">język poetycki</gloss>
+            <gloss xml:lang="pol">słowo poetyckie</gloss>
+            <gloss xml:lang="pol">słowa używane w poezji</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -51566,10 +51574,28 @@
             <pos>noun (common) (futsuumeishi)</pos>
             <pos>noun or participle which takes the aux. verb suru</pos>
             <pos>transitive verb</pos>
-            <gloss xml:lang="eng">hitting</gloss>
+            <gloss xml:lang="eng">striking repeatedly</gloss>
             <gloss xml:lang="eng">battering</gloss>
             <gloss xml:lang="pol">uderzanie</gloss>
+            <gloss xml:lang="pol">wielokrotne uderzanie</gloss>
             <gloss xml:lang="pol">bicie</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <pos>noun or participle which takes the aux. verb suru</pos>
+            <pos>transitive verb</pos>
+            <field>baseball</field>
+            <gloss xml:lang="eng">getting hit after hit off a pitcher</gloss>
+            <gloss xml:lang="pol">odbijanie piłki za piłką od miotacza</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <pos>noun or participle which takes the aux. verb suru</pos>
+            <pos>transitive verb</pos>
+            <field>sports</field>
+            <s_inf xml:lang="pol">np. w tenisie, siatkówce</s_inf>
+            <gloss xml:lang="eng">exchanging practice shots (in tennis, volleyball, etc.)</gloss>
+            <gloss xml:lang="pol">wykonywanie uderzeń treningowych</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -57889,7 +57915,7 @@
             <pos>noun (common) (futsuumeishi)</pos>
             <pos>noun or participle which takes the aux. verb suru</pos>
             <pos>transitive verb</pos>
-            <xref type="see" seq="1603240" xk="編修">編修</xref>
+            <xref type="see" seq="1603240" sno="1" xk="編修">編修[1]</xref>
             <misc>dated term</misc>
             <gloss xml:lang="eng">writing (a book)</gloss>
             <gloss xml:lang="eng">compiling</gloss>
@@ -66351,14 +66377,14 @@
             <pos>noun (common) (futsuumeishi)</pos>
             <xref type="see" seq="1417160" sno="2" xk="単音" xr="たんおん">単音(たんおん)[2]</xref>
             <field>music</field>
-            <s_inf xml:lang="pol">muzyka</s_inf>
+            <s_inf xml:lang="pol">na harmonijce ustnej</s_inf>
             <gloss xml:lang="eng">compound note (on a harmonica)</gloss>
-            <gloss xml:lang="pol">???</gloss>
+            <gloss xml:lang="pol">nuta złożona</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
                 <entries id="150470" dictionaryEntryTypeList="WORD_NOUN" kanji="複音" kana="ふくおん" romaji="fukuon" uniqueKey="複音/ふくおん/1"/>
-                <attributeList type="PRIORITY" value="999"/>
+                <attributeList type="PRIORITY" value="255"/>
                 <groupsList>OTHER</groupsList>
             </oldPolishJapaneseDictionary>
         </misc>
@@ -76518,11 +76544,10 @@
             <pos>noun (common) (futsuumeishi)</pos>
             <xref type="see" seq="2730010" xk="易行道">易行道</xref>
             <field>Buddhism</field>
-            <s_inf xml:lang="pol">buddyzm</s_inf>
             <gloss xml:lang="eng">the hard way</gloss>
             <gloss g_type="expl" xml:lang="eng">striving for enlightenment through one's own efforts (as opposed to reliance on Amitabha)</gloss>
             <gloss xml:lang="pol">trudna droga</gloss>
-            <gloss xml:lang="pol">dążenie do oświecenia poprzez własny wysiłek (w przeciwieństwie do polegania na Amitabha)</gloss>
+            <gloss g_type="expl" xml:lang="pol">dążenie do oświecenia poprzez własny wysiłek (w przeciwieństwie do polegania na Amitabha)</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -85683,7 +85708,7 @@
             <misc>historical term</misc>
             <s_inf xml:lang="pol">z okresu Edo</s_inf>
             <gloss xml:lang="eng">pornographic book (Edo period)</gloss>
-            <gloss xml:lang="pol">erotyczna lub pornograficzna książka</gloss>
+            <gloss xml:lang="pol">pornograficzna książka</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -90760,6 +90785,7 @@
         </k_ele>
         <k_ele>
             <keb>立回り</keb>
+            <ke_inf>search-only kanji form</ke_inf>
         </k_ele>
         <r_ele>
             <reb kana_type="HIRAGANA" romaji="tachi mawari">たちまわり</reb>
@@ -90792,6 +90818,15 @@
             <s_inf xml:lang="pol">w teatrze no, działanie polegające na okrążeniu sceny</s_inf>
             <gloss xml:lang="eng">stroll (in noh, an action piece involving circling the stage)</gloss>
             <gloss xml:lang="pol">przechadzanie się</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <xref type="see" seq="1299150" xk="殺陣">殺陣</xref>
+            <s_inf xml:lang="pol">np. w sztuce, filmie itp.</s_inf>
+            <gloss xml:lang="eng">fight scene (in a play, film, etc.)</gloss>
+            <gloss xml:lang="eng">stage combat</gloss>
+            <gloss xml:lang="pol">scena walki</gloss>
+            <gloss xml:lang="pol">walka sceniczna</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -96712,7 +96747,7 @@
             <pos>noun (common) (futsuumeishi)</pos>
             <field>Shinto</field>
             <gloss xml:lang="eng">Hachiman, god of war and archery</gloss>
-            <gloss xml:lang="pol">bóg wojny</gloss>
+            <gloss xml:lang="pol">Hachiman, bóg wojny i łucznictwa</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -97912,6 +97947,7 @@
             <misc>formal or literary term</misc>
             <gloss xml:lang="eng">(the) old and young</gloss>
             <gloss xml:lang="pol">starość i młodość</gloss>
+            <gloss xml:lang="pol">starzy i młodzi</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -112914,7 +112950,8 @@
             <pos>Godan verb with 'su' ending</pos>
             <pos>transitive verb</pos>
             <gloss xml:lang="eng">to shoot dead (with an arrow)</gloss>
-            <gloss xml:lang="pol">zastrzelić osobę</gloss>
+            <gloss xml:lang="pol">zastrzelić (strzałą)</gloss>
+            <gloss xml:lang="pol">zabić (strzałą)</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -113929,6 +113966,8 @@
             <gloss xml:lang="eng">to break completely</gloss>
             <gloss xml:lang="eng">to bring the house down</gloss>
             <gloss xml:lang="pol">rozbić całkowicie</gloss>
+            <gloss xml:lang="pol">całkowicie zniszczyć</gloss>
+            <gloss xml:lang="pol">zburzyć dom</gloss>
             <gloss xml:lang="pol">???</gloss>
         </sense>
         <misc>
@@ -116060,7 +116099,7 @@
             <gloss xml:lang="eng">to invite in</gloss>
             <gloss xml:lang="eng">to usher in</gloss>
             <gloss xml:lang="pol">zaprosić do</gloss>
-            <gloss xml:lang="pol">zapoczątkować</gloss>
+            <gloss xml:lang="pol">wprowadzać do</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -117376,7 +117415,12 @@
             <keb>受け出す</keb>
         </k_ele>
         <k_ele>
+            <keb>受けだす</keb>
+            <ke_inf>search-only kanji form</ke_inf>
+        </k_ele>
+        <k_ele>
             <keb>請出す</keb>
+            <ke_inf>search-only kanji form</ke_inf>
         </k_ele>
         <r_ele>
             <reb kana_type="HIRAGANA" romaji="uke dasu">うけだす</reb>
@@ -117401,6 +117445,7 @@
             <oldPolishJapaneseDictionary>
                 <entries id="75595" dictionaryEntryTypeList="WORD_VERB_U" kanji="請け出す" kana="うけだす" romaji="uke dasu" uniqueKey="請け出す/うけだす/1"/>
                 <entries id="75636" dictionaryEntryTypeList="WORD_VERB_U" kanji="受け出す" kana="うけだす" romaji="uke dasu" uniqueKey="受け出す/うけだす/1"/>
+                <entries id="328452" dictionaryEntryTypeList="WORD_VERB_U" kanji="受けだす" kana="うけだす" romaji="uke dasu" uniqueKey="受けだす/うけだす/1"/>
                 <entries id="75637" dictionaryEntryTypeList="WORD_VERB_U" kanji="請出す" kana="うけだす" romaji="uke dasu" uniqueKey="請出す/うけだす/1"/>
                 <attributeList type="PRIORITY" value="255"/>
                 <groupsList>OTHER</groupsList>
@@ -119311,6 +119356,18 @@
             <gloss xml:lang="eng">to wring out</gloss>
             <gloss xml:lang="pol">wycisnąć</gloss>
             <gloss xml:lang="pol">wyżymać</gloss>
+        </sense>
+        <sense>
+            <pos>Godan verb with 'su' ending</pos>
+            <pos>transitive verb</pos>
+            <gloss xml:lang="eng">to force out (e.g. a whisper)</gloss>
+            <gloss xml:lang="eng">to strain (one's voice)</gloss>
+            <gloss xml:lang="eng">to rack (one's brains)</gloss>
+            <gloss xml:lang="eng">to come up with (e.g. an idea) with difficulty</gloss>
+            <gloss xml:lang="pol">wydobywać z siebie (np. szept)</gloss>
+            <gloss xml:lang="pol">naprężać (głos)</gloss>
+            <gloss xml:lang="pol">łamać sobie głowę</gloss>
+            <gloss xml:lang="pol">wymyślać (np. pomysł) z trudem</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -123207,12 +123264,29 @@
         </r_ele>
         <sense>
             <pos>Godan verb with 'u' ending</pos>
+            <pos>intransitive verb</pos>
             <gloss xml:lang="eng">to pass each other</gloss>
             <gloss xml:lang="eng">to cross paths</gloss>
             <gloss xml:lang="pol">wymijać się wzajemnie</gloss>
             <gloss xml:lang="pol">mijać się wzajemnie</gloss>
             <gloss xml:lang="pol">napotykać</gloss>
             <gloss xml:lang="pol">spotykać</gloss>
+        </sense>
+        <sense>
+            <pos>Godan verb with 'u' ending</pos>
+            <pos>transitive verb</pos>
+            <gloss xml:lang="eng">to put (something) in the wrong place</gloss>
+            <gloss xml:lang="eng">to mistakenly put into</gloss>
+            <gloss xml:lang="pol">położyć (coś) w niewłaściwym miejscu</gloss>
+            <gloss xml:lang="pol">przez pomyłkę włożyć do</gloss>
+        </sense>
+        <sense>
+            <pos>Godan verb with 'u' ending</pos>
+            <pos>intransitive verb</pos>
+            <gloss xml:lang="eng">to alternate</gloss>
+            <gloss xml:lang="eng">to be staggered</gloss>
+            <gloss xml:lang="pol">występować naprzemiennie</gloss>
+            <gloss xml:lang="pol">być naprzemienny</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -125108,6 +125182,14 @@
             <gloss xml:lang="pol">ekscytować się</gloss>
             <gloss xml:lang="pol">być podekscytowanym</gloss>
             <gloss xml:lang="pol">stać się żywiołowy</gloss>
+        </sense>
+        <sense>
+            <pos>Godan verb with 'tsu' ending</pos>
+            <pos>intransitive verb</pos>
+            <gloss xml:lang="eng">to become tense</gloss>
+            <gloss xml:lang="eng">to become agitated</gloss>
+            <gloss xml:lang="pol">zacząć się denerwować</gloss>
+            <gloss xml:lang="pol">zacząć się wzburzać</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -127507,13 +127589,14 @@
             <pos>Godan verb with 'su' ending</pos>
             <pos>transitive verb</pos>
             <s_inf xml:lang="eng">as 手を〜</s_inf>
+            <s_inf xml:lang="pol">jako 手を〜</s_inf>
             <gloss xml:lang="eng">to wave back</gloss>
-            <gloss xml:lang="pol">???</gloss>
+            <gloss xml:lang="pol">odmachać</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
                 <entries id="102755" dictionaryEntryTypeList="WORD_VERB_U" kanji="振り返す" kana="ふりかえす" romaji="furi kaesu" uniqueKey="振り返す/ふりかえす/1"/>
-                <attributeList type="PRIORITY" value="999"/>
+                <attributeList type="PRIORITY" value="255"/>
                 <groupsList>OTHER</groupsList>
             </oldPolishJapaneseDictionary>
         </misc>
@@ -128811,7 +128894,7 @@
         <sense>
             <pos>Godan verb with 'ru' ending</pos>
             <pos>intransitive verb</pos>
-            <s_inf xml:lang="pol">np. słup dymu</s_inf>
+            <s_inf xml:lang="pol">np. słup dymu, para i etc</s_inf>
             <gloss xml:lang="eng">to rise (of smoke, steam, etc.)</gloss>
             <gloss xml:lang="eng">to go up</gloss>
             <gloss xml:lang="pol">unosić się</gloss>
@@ -130390,7 +130473,7 @@
             <pos>pronoun</pos>
             <xref type="see" seq="1324960" sno="6" xk="主" xr="ぬし">主(ぬし)[6]</xref>
             <misc>dated term</misc>
-            <s_inf xml:lang="pol">kiedy odnosimy się do równych sobie lub niższych rangą, archaizm</s_inf>
+            <s_inf xml:lang="pol">w odniesieniu do osób równych sobie lub niższych rangą</s_inf>
             <gloss xml:lang="eng">you (when referring to one's equals or inferiors)</gloss>
             <gloss xml:lang="pol">ty</gloss>
         </sense>
@@ -134768,6 +134851,8 @@
             <gloss xml:lang="eng">last ray of hope</gloss>
             <gloss xml:lang="eng">only hope</gloss>
             <gloss xml:lang="pol">ostatni promyk nadziei</gloss>
+            <gloss xml:lang="pol">ostatnia iskierka nadziei</gloss>
+            <gloss xml:lang="pol">jedyna nadzieja</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -136466,20 +136551,39 @@
         </r_ele>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
-            <gloss xml:lang="eng">ferry (crossing)</gloss>
-            <gloss xml:lang="eng">ferry(boat)</gloss>
-            <gloss xml:lang="pol">przeprawa</gloss>
-            <gloss xml:lang="pol">przewóz</gloss>
+            <pos>noun, used as a suffix</pos>
+            <gloss xml:lang="eng">handing over</gloss>
+            <gloss xml:lang="eng">delivery</gloss>
+            <gloss xml:lang="pol">przekazanie</gloss>
+            <gloss xml:lang="pol">dostawa</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <gloss xml:lang="eng">ferryboat</gloss>
+            <gloss xml:lang="eng">ferry</gloss>
             <gloss xml:lang="pol">prom</gloss>
         </sense>
         <sense>
-            <pos>suffix</pos>
-            <gloss xml:lang="eng">delivery</gloss>
-            <gloss xml:lang="pol">dostawa</gloss>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <gloss xml:lang="eng">ferrying (e.g. people) over</gloss>
+            <gloss xml:lang="pol">przewóz (np. osób) przez</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <gloss xml:lang="eng">ferry (crossing)</gloss>
+            <gloss xml:lang="pol">przeprawa</gloss>
+            <gloss xml:lang="pol">przewóz</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <gloss xml:lang="eng">gangplank</gloss>
+            <gloss xml:lang="eng">gangboard</gloss>
+            <gloss xml:lang="pol">trap</gloss>
+            <gloss xml:lang="pol">kładka</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
-                <entries id="34775" dictionaryEntryTypeList="WORD_NOUN,WORD_SUFFIX" kanji="渡し" kana="わたし" romaji="watashi" uniqueKey="渡し/わたし/1"/>
+                <entries id="34775" dictionaryEntryTypeList="WORD_NOUN,WORD_NOUN_SUFFIX" kanji="渡し" kana="わたし" romaji="watashi" uniqueKey="渡し/わたし/1"/>
                 <attributeList type="COMMON_WORD"/>
                 <attributeList type="PRIORITY" value="103"/>
                 <groupsList>OTHER</groupsList>
@@ -148121,6 +148225,10 @@
         <r_ele>
             <reb kana_type="HIRAGANA" romaji="en o kiru">えんをきる</reb>
         </r_ele>
+        <r_ele>
+            <reb kana_type="HIRAGANA" romaji="en kiru">えんきる</reb>
+            <re_inf>search-only kana form</re_inf>
+        </r_ele>
         <sense>
             <pos>expressions (phrases, clauses, etc.)</pos>
             <pos>Godan verb with 'ru' ending</pos>
@@ -148132,9 +148240,13 @@
         <misc>
             <oldPolishJapaneseDictionary>
                 <entries id="155839" dictionaryEntryTypeList="WORD_VERB_U,WORD_EXPRESSION" kanji="縁を切る" kana="えんをきる" romaji="en o kiru" uniqueKey="縁を切る/えんをきる/1"/>
+                <entries id="328285" dictionaryEntryTypeList="WORD_VERB_U,WORD_EXPRESSION" kanji="縁を切る" kana="えんきる" romaji="en kiru" uniqueKey="縁を切る/えんきる/1"/>
                 <entries id="323643" dictionaryEntryTypeList="WORD_VERB_U,WORD_EXPRESSION" kanji="縁をきる" kana="えんをきる" romaji="en o kiru" uniqueKey="縁をきる/えんをきる/1"/>
+                <entries id="328286" dictionaryEntryTypeList="WORD_VERB_U,WORD_EXPRESSION" kanji="縁をきる" kana="えんきる" romaji="en kiru" uniqueKey="縁をきる/えんきる/1"/>
                 <entries id="323644" dictionaryEntryTypeList="WORD_VERB_U,WORD_EXPRESSION" kanji="縁切る" kana="えんをきる" romaji="en o kiru" uniqueKey="縁切る/えんをきる/1"/>
+                <entries id="328287" dictionaryEntryTypeList="WORD_VERB_U,WORD_EXPRESSION" kanji="縁切る" kana="えんきる" romaji="en kiru" uniqueKey="縁切る/えんきる/1"/>
                 <entries id="323645" dictionaryEntryTypeList="WORD_VERB_U,WORD_EXPRESSION" kanji="縁きる" kana="えんをきる" romaji="en o kiru" uniqueKey="縁きる/えんをきる/1"/>
+                <entries id="328288" dictionaryEntryTypeList="WORD_VERB_U,WORD_EXPRESSION" kanji="縁きる" kana="えんきる" romaji="en kiru" uniqueKey="縁きる/えんきる/1"/>
                 <attributeList type="PRIORITY" value="255"/>
                 <groupsList>OTHER</groupsList>
             </oldPolishJapaneseDictionary>
@@ -161812,7 +161924,7 @@
         </sense>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
-            <gloss xml:lang="eng">branch of neo-Confusianist scholarship</gloss>
+            <gloss xml:lang="eng">branch of neo-Confucianist scholarship</gloss>
             <gloss xml:lang="pol">gałąź nauki neokonfucjanizmu</gloss>
         </sense>
         <misc>
@@ -175950,7 +176062,6 @@
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <misc>archaic</misc>
-            <s_inf xml:lang="pol">archaizm</s_inf>
             <gloss xml:lang="eng">within the town limits of Edo</gloss>
             <gloss xml:lang="pol">w granicach miasta Edo</gloss>
         </sense>
@@ -184382,6 +184493,7 @@
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <pos>nouns which may take the genitive case particle 'no'</pos>
+            <field>biology</field>
             <gloss xml:lang="eng">vesicle</gloss>
             <gloss xml:lang="pol">pęcherzyk</gloss>
         </sense>
@@ -185680,7 +185792,7 @@
             <pos>expressions (phrases, clauses, etc.)</pos>
             <pos>Ichidan verb</pos>
             <gloss xml:lang="eng">to be mentally fatigued</gloss>
-            <gloss xml:lang="eng">to tired to the bone</gloss>
+            <gloss xml:lang="eng">to be tired to the bone</gloss>
             <gloss xml:lang="pol">być psychicznie zmęczony</gloss>
             <gloss xml:lang="pol">być zmęczony do szpiku kości</gloss>
         </sense>
@@ -198935,7 +199047,6 @@
         <sense>
             <pos>expressions (phrases, clauses, etc.)</pos>
             <misc>rare term</misc>
-            <s_inf xml:lang="pol">mało znane słowo</s_inf>
             <gloss xml:lang="eng">noble birth</gloss>
             <gloss xml:lang="pol">szlachetne urodzenie</gloss>
         </sense>
@@ -198981,9 +199092,8 @@
             <pos>expressions (phrases, clauses, etc.)</pos>
             <pos>noun (common) (futsuumeishi)</pos>
             <misc>archaic</misc>
+            <s_inf xml:lang="pol">około godziny 8 (rano) 7-9 lub 8-10</s_inf>
             <gloss xml:lang="eng">hour of the Dragon (around 8am, 7-9am, or 8-10am)</gloss>
-            <gloss xml:lang="pol">8 rano (godzina)</gloss>
-            <gloss xml:lang="pol">piąta godzina</gloss>
             <gloss xml:lang="pol">Godzina Smoka</gloss>
         </sense>
         <misc>
@@ -203674,7 +203784,7 @@
         <sense>
             <pos>expressions (phrases, clauses, etc.)</pos>
             <pos>Godan verb with 'ru' ending</pos>
-            <xref type="see" seq="1420380" xk="知ったかぶり">知ったかぶり</xref>
+            <xref type="see" seq="1420380" sno="1" xk="知ったかぶり">知ったかぶり[1]</xref>
             <gloss xml:lang="eng">to pretend to know everything</gloss>
             <gloss xml:lang="eng">to pretend to be an expert</gloss>
             <gloss xml:lang="pol">udawać, że wszystko wie się</gloss>
@@ -210316,9 +210426,10 @@
         </r_ele>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
-            <s_inf xml:lang="pol">odbywa się w świątyni Otori każdego dnia ptaka w listopadzie</s_inf>
+            <s_inf xml:lang="pol">odbywa się w świątyni Ōtori każdego dnia ptaka w listopadzie</s_inf>
             <gloss xml:lang="eng">tori-no-ichi (held at Ōtori Shrine on each day of the Rooster in November)</gloss>
             <gloss xml:lang="pol">Targ Dnia Ptaków</gloss>
+            <gloss xml:lang="pol">tori-no-ichi</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -210384,6 +210495,7 @@
             <pos>Ichidan verb</pos>
             <gloss xml:lang="eng">to shut a door</gloss>
             <gloss xml:lang="pol">zamykać drzwi</gloss>
+            <gloss xml:lang="pol">zamknąć drzwi</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
